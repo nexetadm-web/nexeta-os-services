@@ -1,0 +1,10 @@
+{
+  "name": "nexeta-api",
+  "version": "1.0.0",
+  "description": "Appwrite Serverless Gateway API Function for Nexeta Service OS",
+  "type": "commonjs",
+  "main": "src/main.js",
+  "dependencies": {
+    "node-appwrite": "^29.1.0"
+  }
+}
