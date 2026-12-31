@@ -1,5 +1,3 @@
-# nexeta-os-services
-An complete system for international companies to operate their clients. with leads, customers, services, job, calendars etc
 # Nexeta OS Services
 
 > A multi-tenant Service Management platform to manage leads, customers, jobs, quotes, invoices, and payments from one dashboard.
@@ -11,6 +9,8 @@ An complete system for international companies to operate their clients. with le
 ## Overview
 
 Nexeta OS is a real-time operational dashboard built for service-based businesses and consulting workspaces. Each business gets its own isolated workspace (tenant), where it can track customers, schedule jobs, send quotes, generate invoices, and monitor collections and outstanding payments.
+## Screenshots
+<img width="2528" height="1194" alt="Screenshot 2026-12-31 140359" src="https://github.com/user-attachments/assets/1dd8fc10-8340-4262-97b8-27daf06efcfa" />
 
 ## Features
 
